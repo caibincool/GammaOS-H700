@@ -1,0 +1,19 @@
+# H700 使用原生 ANBERNIC 输入，覆盖面向其他机型的抓取转换服务。
+service rgp2xbox /system/bin/sh -c "exit 0"
+    override
+    disabled
+    oneshot
+    user shell
+    group shell
+    seclabel u:r:shell:s0
+
+# 日志由独立子进程打开，不向 zygote 继承额外文件描述符。
+on property:sys.boot_completed=1
+    start h700-input-status
+
+service h700-input-status /system/bin/sh /system/etc/init/h700-input-status.sh
+    disabled
+    oneshot
+    user root
+    group root system input shell log readproc
+    seclabel u:r:shell:s0

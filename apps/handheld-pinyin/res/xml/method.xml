@@ -1,0 +1,4 @@
+<input-method xmlns:android="http://schemas.android.com/apk/res/android">
+    <subtype android:label="@string/pinyin_name" android:imeSubtypeLocale="zh_CN"
+        android:languageTag="zh-CN" android:imeSubtypeMode="keyboard" />
+</input-method>

@@ -1,0 +1,39 @@
+{
+  "description": "External user-supplied resources manifest for GammaOS H700 Open-Source builds. None of these binaries or media files are bundled in this repository.",
+  "required_base_images": {
+    "esde_dir": "resources/images/esde/GammaOS-H700-<model>.img",
+    "freedeck_dir": "resources/images/freedeck/GammaOS-H700-<model>.img",
+    "from_scratch_experimental": [
+      "resources/images/freeos/FreeOS-H700-<model>.img",
+      "resources/images/GammaOS_Core_Beta3_TSP.img"
+    ]
+  },
+  "optional_system_binaries": {
+    "magisk_apk": "resources/magisk/Magisk-v31.1.apk",
+    "grow_gpt_arm64": "resources/grow/h700-grow-gpt",
+    "bluetooth_hal": [
+      "resources/bluetooth/libbt-vendor.so",
+      "resources/bluetooth/h700-bt-wake",
+      "resources/bluetooth/android.hardware.bluetooth@1.0-impl.so",
+      "resources/bluetooth/android.hardware.bluetooth@1.0-service"
+    ],
+    "gamma_apps": [
+      "resources/gamma_apps/GammaNavigation.apk",
+      "resources/gamma_apps/GammaReleaseLid.apk",
+      "resources/gamma_apps/H700Rotation.apk"
+    ]
+  },
+  "optional_frontends_and_emulators": {
+    "esde_apk": "resources/frontends/ES-DE.apk",
+    "freedeck_apk": "resources/frontends/FreeDeck.apk",
+    "retroarch_apk": "resources/emulators/RetroArch.apk",
+    "ppsspp_apk": "resources/emulators/PPSSPP.apk",
+    "armsx2_apk": "resources/emulators/ARMSX2.apk"
+  },
+  "excluded_by_policy": [
+    "Game ROMs (ISO, CHD, WBFS, XCI, NSP, ZIP)",
+    "Console BIOS and encryption keys (prod.keys, Switch .nca firmware, PS2 BIOS)",
+    "Scraped game covers, marquees, and videos",
+    "Third-party app store / browser APKs"
+  ]
+}

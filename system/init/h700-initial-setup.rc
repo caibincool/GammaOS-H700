@@ -1,0 +1,10 @@
+# 独立安装进程负责可重试初始化，不修改启动向导状态来掩盖安装失败。
+on property:sys.boot_completed=1
+    start h700-initial-setup
+
+service h700-initial-setup /system/bin/sh /system/etc/init/h700-initial-setup.sh
+    disabled
+    oneshot
+    user root
+    group root system shell log sdcard_rw media_rw ext_data_rw readproc
+    seclabel u:r:shell:s0

@@ -1,0 +1,233 @@
+<?xml version="1.0"?>
+<!-- This is the ES-DE find rules configuration file for Android -->
+<ruleList>
+    <emulator name="PPSSPP">
+        <!-- Sony PlayStation Portable emulator PPSSPP -->
+        <rule type="androidpackage">
+            <entry>org.ppsspp.ppsspp/.PpssppActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="PPSSPP-GOLD">
+        <!-- Sony PlayStation Portable emulator PPSSPP -->
+        <rule type="androidpackage">
+            <entry>org.ppsspp.ppssppgold/org.ppsspp.ppsspp.PpssppActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor.engine/.GameActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-7533">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor7533.engine/org.openbor.engine.GameActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-6391">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor6391.engine/org.libsdl.app.SDLActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-PLUS-526">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor526.engine/org.openbor.engine.GameActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-PLUS-413">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor413.engine/org.openbor.engine.GameActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-PLUS-262">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openbor262.engine/org.libsdl.app.SDLActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="OPENBOR-FFLNS">
+        <!-- OpenBOR Game Engine -->
+        <rule type="androidpackage">
+            <entry>org.openborfflns.engine/org.libsdl.app.SDLActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="YUZU">
+        <!-- switch emulator YUZU -->
+        <rule type="androidpackage">
+            <entry>org.yuzu.yuzu_emu/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="YUZU+">
+        <!-- switch emulator YUZU+ -->
+        <rule type="androidpackage">
+            <entry>org.yuzu.yuzu_plus/org.yuzu.yuzu_plus.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="SUYU">
+        <!-- switch emulator SUYU -->
+        <rule type="androidpackage">
+            <entry>org.suyu.suyu_emu/org.suyu.suyu_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="SUDACHI">
+        <!-- switch emulator SUDACHI -->
+        <rule type="androidpackage">
+            <entry>org.sudachi.sudachi_emu/org.sudachi.sudachi_emu.activities.EmulationActivity</entry>
+            <entry>org.sudachi.sudachi_emu.ea/org.sudachi.sudachi_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="ZINUX">
+        <!-- switch emulator Zinux -->
+        <rule type="androidpackage">
+            <entry>org.Ziunx.Ziunx_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="UZUY">
+        <!-- switch emulator uzuy -->
+        <rule type="androidpackage">
+            <entry>org.uzuy.uzuy_emu/org.uzuy.uzuy_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="CITRON">
+        <!-- switch emulator Citron -->
+        <rule type="androidpackage">
+            <entry>org.citron.citron_emu/org.citron.citron_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>	
+    <emulator name="EDEN">
+        <!-- switch emulator Eden -->
+        <rule type="androidpackage">
+            <entry>dev.legacy.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
+            <entry>dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="SOLARUS">
+        <!-- solarus emulator Solarus Launcher -->
+        <rule type="androidpackage">
+            <entry>org.solarus_games.solarus/.MainActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="LOVE2D">
+        <!-- LOVE2D emulator LoveLoader -->
+        <rule type="androidpackage">
+            <entry>org.love2d.android/org.love2d.android.GameActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="JL-MOD-CONFIG">
+        <!-- j2me emulator JL-MOD -->
+        <rule type="androidpackage">
+            <entry>ru.woesss.j2meloader/ru.playsoftware.j2meloader.config.ConfigActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="JOIPLAY-BIGCUP">
+        <!-- rpgmaker emulator JOIPLAY -->
+        <rule type="androidpackage">
+            <entry>cyou.joiplay.joiplay/.activities.ShortcutActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="JOIPLAY">
+        <!-- rpgmaker emulator JOIPLAY -->
+        <rule type="androidpackage">
+            <entry>cyou.joiplay.joiplay/cyou.joiplay.joiplay.activities.SplashActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="MALDIVES">
+        <!-- rpgmaker emulator MALDVES -->
+        <rule type="androidpackage">
+            <entry>net.miririt.maldivesplayer/net.miririt.maldives.MainActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="AOPAOP">
+        <!-- rpgmaker emulator AOPAOP -->
+        <rule type="androidpackage">
+            <entry>com.aopaop.app/com.aopaop.app.module.common.SplashActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="MINE">
+        <!-- ons emulator MINE -->
+        <rule type="androidpackage">
+            <entry>cn.natdon.onscripterv2/cn.natdon.onscripterv2.start</entry>
+        </rule>
+    </emulator>
+    <emulator name="TYRANOR">
+        <!-- emulator Tyranor -->
+        <rule type="androidpackage">
+            <entry>com.akira.tyranoemu/com.akira.tyranoemu.app.TyActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="PLAYSTATION-MOBILE">
+        <rule type="androidpackage">
+            <entry>com.playstation.psstore/com.playstation.psstore.ui.start.StartPsmContentBridgeActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="MOONLIGHT">
+        <rule type="androidpackage">
+            <entry>com.limelight/com.limelight.ShortcutTrampoline</entry>
+        </rule>
+    </emulator>
+    <emulator name="MOONLIGHT-DEBUG">
+        <rule type="androidpackage">
+            <entry>com.limelight.debug/com.limelight.ShortcutTrampoline</entry>
+        </rule>
+    </emulator>
+    <!-- Exagear -->
+    <emulator name="EXAGEAR">
+        <rule type="androidpackage">
+            <entry>com.ludashi.benchmara/com.ludashi.benchmara.activities.EDStartupActivity</entry>
+        </rule>
+    </emulator>
+    <!-- 云游戏 -->
+    <emulator name="CLOUD-GAME">
+        <rule type="androidpackage">
+            <entry>com.tdzy.cloudgame/.ui.activity.HandheldConsoleActivity</entry>
+        </rule>
+    </emulator>
+    <!-- 原版包名 -->
+    <emulator name="WINLATOR">
+        <rule type="androidpackage">
+            <entry>com.winlator/com.winlator.MainActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="WINLATOR-CMOD">
+        <rule type="androidpackage">
+            <entry>com.winlator.cmod/.XServerDisplayActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="WINLATOR-BONIC-LUDASHI">
+        <rule type="androidpackage">
+            <entry>com.ludashi.benchmark/.XServerDisplayActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="EGG-GAME">
+        <rule type="androidpackage">
+            <entry>com.xiaoji.egggame/com.xj.app.SplashActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="GAME-DREAM-FACTORY">
+        <rule type="androidpackage">
+            <entry>com.GameDreamFactoryAndroid/com.GameDreamFactoryAndroid.activities.MainActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="SUPER3">
+        <rule type="androidpackage">
+            <entry>com.izzy2lost.super3/.Super3Activity</entry>
+        </rule>
+    </emulator>
+    
+    <emulator name="ARMSX2">
+        <rule type="androidpackage">
+            <entry>com.armsx2.nightly/com.armsx2.MainActivity</entry>
+        </rule>
+    </emulator>
+    <emulator name="DOLPHIN">
+        <!-- Nintendo GameCube and Wii emulator Dolphin MMJR2 -->
+        <rule type="androidpackage">
+            <entry>org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.activities.EmulationActivity</entry>
+            <entry>org.dolphinemu.dolphinemu/.activities.EmulationActivity</entry>
+        </rule>
+    </emulator>
+</ruleList>

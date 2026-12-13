@@ -1,0 +1,35 @@
+# Build outputs & working directories
+output/
+work/
+repair-work/
+extracted/
+build/
+
+# User-supplied binary images & preinstalled resources (never committed)
+resources/*
+!resources/README.md
+*.img
+*.apk
+*.idsig
+*.bin
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
+*.iso
+*.chd
+*.wbfs
+*.xci
+*.nsp
+*.nca
+*.keys
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local environment overrides
+.env
+config/paths.env
